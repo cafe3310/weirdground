@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Building Path and Username Test</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #f7f9fc 0%, #dfe9f3 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    main {
+      background-color: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(15, 23, 42, 0.16);
+      max-width: 720px;
+      width: 92%;
+      padding: 32px 40px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 8px;
+      color: #0f172a;
+    }
+
+    p.lead {
+      margin: 0;
+      color: #475569;
+    }
+
+    section + section {
+      margin-top: 28px;
+    }
+
+    .info {
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 12px;
+      padding: 20px;
+      background-color: rgba(241, 245, 249, 0.6);
+    }
+
+    dl {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 12px 18px;
+      margin: 0;
+    }
+
+    dt {
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    dd {
+      margin: 0;
+      color: #334155;
+    }
+
+    .tools ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .tool-card {
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 12px;
+      padding: 16px;
+      background-color: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+    }
+
+    .tool-name {
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .tool-namespace {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Building Path and Username Test Page</h1>
+      <p class="lead">Demonstrating basic structure while surfacing environment and tool context.</p>
+    </header>
+
+    <section class="info">
+      <h2>Test Context</h2>
+      <dl>
+        <dt>Building Path</dt>
+        <dd>Main Campus / Building A / Research Lab</dd>
+
+        <dt>Username</dt>
+        <dd>test.user</dd>
+
+        <dt>Current Working Directory</dt>
+        <dd>/home/engine/project</dd>
+      </dl>
+    </section>
+
+    <section class="tools">
+      <h2>Available Tools</h2>
+      <ul>
+        <li class="tool-card">
+          <span class="tool-name">functions.EditFile</span>
+          <span class="tool-namespace">&mdash; Precise single-instance text replacement within files.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.WriteFile</span>
+          <span class="tool-namespace">&mdash; Create or overwrite files with provided content.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.ReadFile</span>
+          <span class="tool-namespace">&mdash; Inspect file contents to understand existing code.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.LsTool</span>
+          <span class="tool-namespace">&mdash; List directory contents to explore the repository.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.GlobTool</span>
+          <span class="tool-namespace">&mdash; Find files using glob patterns.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.GrepTool</span>
+          <span class="tool-namespace">&mdash; Search file contents with regular expressions.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.TerminalTool</span>
+          <span class="tool-namespace">&mdash; Execute shell commands in the project workspace.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.think</span>
+          <span class="tool-namespace">&mdash; Log structured reasoning without mutating files.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.UpdateMemory</span>
+          <span class="tool-namespace">&mdash; Persist generalized knowledge about the codebase.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.GetCommitInfoForLines</span>
+          <span class="tool-namespace">&mdash; Retrieve git history context for specific file lines.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.resolve-library-id</span>
+          <span class="tool-namespace">&mdash; Locate documentation identifiers for external libraries.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.get-library-docs</span>
+          <span class="tool-namespace">&mdash; Fetch documentation snippets for referenced libraries.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">functions.finish</span>
+          <span class="tool-namespace">&mdash; Trigger validation checks and finalize the task.</span>
+        </li>
+        <li class="tool-card">
+          <span class="tool-name">multi_tool_use.parallel</span>
+          <span class="tool-namespace">&mdash; Execute compatible tools concurrently when suitable.</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
