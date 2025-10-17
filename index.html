@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>three.js 火山爆发演示</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background: #05070f;
+        font-family: "Segoe UI", Roboto, sans-serif;
+        color: #f0f3ff;
+        overflow: hidden;
+      }
+
+      #volcano-canvas {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+      }
+
+      #overlay {
+        position: fixed;
+        left: 24px;
+        bottom: 24px;
+        padding: 12px 16px;
+        background: rgba(7, 11, 22, 0.6);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        backdrop-filter: blur(8px);
+        font-size: 14px;
+        line-height: 1.6;
+        pointer-events: none;
+      }
+
+      #overlay strong {
+        display: block;
+        font-size: 16px;
+        margin-bottom: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="volcano-canvas"></canvas>
+    <div id="overlay">
+      <strong>火山爆发演示</strong>
+      拖动旋转 · 滚轮缩放 · 欣赏粒子效果
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
